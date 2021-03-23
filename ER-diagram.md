@@ -1,1 +1,1 @@
-![](https://github.com/lina1812/TestGuru/blob/master/public/Untitled%20Diagram.svg)
+![](https://github.com/lina1812/TestGuru/blob/master/public/TestGuru.svg)
